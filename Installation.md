@@ -71,57 +71,15 @@ Add the plugin:
 
 For iOS, follow these steps:
 
-1. Go platforms/ios and click on [ProjectName].xcodeproj to open it with XCode
+1. Go `platforms/ios` and click on [ProjectName].xcodeproj to open it with XCode
 2. Go to your project settings
-3. In `General`, change `Deployment Target` to 7.0 or above
-4. Go to `Build Settings` and change:
+3. In General, change Deployment Target to 7.0 or above
+4. Go to Build Settings and change:
+ 
+`Valid Architectures => armv7`
 
-`    Valid Architectures => armv7`
-    `Build Active Architecture Only => No`
-    `Objective-C Bridging Header => `
-        `[ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
+`Build Active Architecture Only => No`
 
-5. Repeat step #4 for the CordovaLib project
+`Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
 
-### Usage Example 
-
-Note that this should be done on the callee side *before* the caller side.
-
-```javascript
-var phonertc = cordova.require('com.dooble.phonertc.PhoneRTC');
-
-phonertc.call({ 
-    isInitator: true, // Caller or callee?
-    turn: {
-        host: 'turn:turn.example.com:3478',
-        username: 'user',
-        password: 'pass'
-    },
-    sendMessageCallback: function (data) {
-        // PhoneRTC wants to send a message to your target, use
-        // your signaling server here to send the message.
-        signaling.sendMessage(target, { 
-            type: 'webrtc_handshake',
-            data: data
-        });
-    },
-    answerCallback: function () {
-        alert('Callee answered!');
-    },
-    disconnectCallback: function () {
-        alert('Call disconnected!');
-    },
-    video: {  // Remove this property if you don't want video chat
-    	localVideo: document.getElementById('localVideo'),
-        remoteVideo: document.getElementById('remoteVideo')
-    }
-});
-
-signaling.onMessage = function (message) {
-    if (message.type === 'webrtc_handshake') {
-        // when a message is received from the signaling server, 
-        // notify the PhoneRTC plugin.
-        phonertc.receiveMessage(message.data);
-    }
-};
-```
+Repeat step #4 for the CordovaLib project
