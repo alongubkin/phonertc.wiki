@@ -4,9 +4,40 @@
 
 In order to use PhoneRTC in your app, you will need to set up 3 things:
 
-1. Signaling server
+1. PhoneRTC Cordova plugin
 2. TURN server
-3. PhoneRTC Cordova plugin
+3. Signaling server
+
+### Plugin Installation
+
+Install Cordova:
+
+    npm install -g cordova ios-deploy
+    
+Create a new Cordova project:
+
+    cordova create <name>
+    cordova platform add ios android
+    cordova platform add browser --usegit
+
+Add the plugin:
+
+    cordova plugin add https://github.com/alongubkin/phonertc.git
+
+For iOS, follow these steps:
+
+1. Go `platforms/ios` and click on [ProjectName].xcodeproj to open it with XCode
+2. Go to your project settings
+3. In General, change Deployment Target to 7.0 or above
+4. Go to Build Settings and change:
+ 
+`Valid Architectures => armv7`
+
+`Build Active Architecture Only => No`
+
+`Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
+
+Repeat step 4 for the CordovaLib project
 
 ### Setting up a Signaling server
 
@@ -55,34 +86,3 @@ Next, open `/etc/turnuserdb.conf` and add a new user at the end of the file. The
 To start the TURN server, run the following command:
 
     sudo /etc/init.d/rfc5766-turn-server start
-
-### Plugin Installation
-
-Install Cordova:
-
-    npm install -g cordova ios-deploy
-    
-Create a new Cordova project:
-
-    cordova create <name>
-    cordova platform add ios android
-    cordova platform add browser --usegit
-
-Add the plugin:
-
-    cordova plugin add https://github.com/alongubkin/phonertc.git
-
-For iOS, follow these steps:
-
-1. Go `platforms/ios` and click on [ProjectName].xcodeproj to open it with XCode
-2. Go to your project settings
-3. In General, change Deployment Target to 7.0 or above
-4. Go to Build Settings and change:
- 
-`Valid Architectures => armv7`
-
-`Build Active Architecture Only => No`
-
-`Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
-
-Repeat step #4 for the CordovaLib project
