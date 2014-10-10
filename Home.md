@@ -11,3 +11,13 @@ It supports Android, iOS and Browser platforms.
 * [Getting Started](/alongubkin/phonertc/wiki/Getting-Started)
 * [API Reference](/alongubkin/phonertc/wiki/API-Reference)
 * [Frequently Asked Questions](/alongubkin/phonertc/wiki/F.A.Q)
+
+## What's new in PhoneRTC 2.0?
+
+* The iOS plugin has been rewritten in Swift
+* Multi-session support
+* Browser support
+* Demo app based on Ionic Framework
+* New website
+* Renegotiation
+* Documentation
