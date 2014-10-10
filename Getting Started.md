@@ -10,7 +10,7 @@ If you didn't, please follow the instructions in the [Installation](/alongubkin/
 
 PhoneRTC's most basic concept is the **Session** - a connection between exactly 2 users. All voice calls, video calls and even group calls work with Sessions. 
 
-To start a new session, you'll first need to create a new `Session` object in _both users_. Here's an example for creating a `Session` object:
+To start a new session, you'll first need to create a new `Session` object in _both users_. Here's an example of creating a `Session` object:
 
     var config = {
         isInitiator: true,
