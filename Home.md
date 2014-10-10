@@ -5,5 +5,5 @@
 * [Introduction](http://phonertc.io/)
 * [Installation](/alongubkin/phonertc/wiki/Installation)
 * [Tutorials](/alongubkin/phonertc/wiki/Tutorials)
-* [Frequently Asked Questions](/alongubkin/phonertc/wiki/F.A.Q)
 * [API Reference](/alongubkin/phonertc/wiki/API-Reference)
+* [F.A.Q](/alongubkin/phonertc/wiki/F.A.Q)
