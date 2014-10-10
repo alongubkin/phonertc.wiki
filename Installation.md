@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Installation**
+
 ### Overview
 
 In order to use PhoneRTC in your app, you will need to set up 3 things:
