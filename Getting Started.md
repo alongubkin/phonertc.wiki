@@ -64,3 +64,11 @@ We'll also handle the `answer` and `disconnect` events:
     session.on('disconnect', function () { 
         console.log('Other client disconnected!');
     });
+
+## Calling
+
+After we've created a new session, configured it, and handled its events - we can now actually start the call. 
+
+    session.call();
+
+**Note:** The callee (the client with `isInitiator = false`) must use the `call` function **_before_** the caller (the client with `isInitiator = true`).
