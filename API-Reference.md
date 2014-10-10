@@ -30,8 +30,8 @@ Remove an event handler.
 
 Handle a message that was sent by the session peer. `data` must be an object.
 
-<a name="call" href="#call">#</a> **Session.call**(data)
+<a name="call" href="#call">#</a> **Session.call**()
 
-Start a call.
+Initialize a call by starting the PhoneRTC handshaking process.
 
 Note that this should be called on the client with `config.isInitiator = false` _before_ the client with `config.isInitiator = true`.
