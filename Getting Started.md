@@ -115,8 +115,8 @@ In PhoneRTC, group calls work by creating multiple sessions. Let's assume we hav
 
 So there isn't really anything new here. When the group admin (or whatever) adds a new user to the group call, he needs to do 3 things:
 
- * Send a message to the new user with a list of the existing users (including himself)
- * Send a message to the existing users with the details of the new user
- * Create a new session between himself and the new user
+ 1. Send a message to the new user with a list of the existing users (including himself)
+ 2. Send a message to the existing users with the details of the new user
+ 3. Create a new session between himself and the new user
 
 The new user who receives the existing users list needs to start a session with each one of them, and each of the existing users needs to start a session with the new user. That's it!
