@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Getting Started**
 
-## Getting Started 
+### Getting Started 
 
 This tutorial assumes that you've successfully installed the PhoneRTC plugin, and have a working TURN and signaling servers. 
 
