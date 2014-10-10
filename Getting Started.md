@@ -6,4 +6,4 @@ If you don't, please follow the instructions in the [Installation](/alongubkin/p
 
 ## Sessions
 
-PhoneRTC's most basic concept is the **Session**. A session is a connection between two users. 
+PhoneRTC's most basic concept is the **Session**. Session is a connection between two users. 
