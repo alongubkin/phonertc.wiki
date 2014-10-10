@@ -4,7 +4,7 @@ In order to use PhoneRTC in your app, you will need to set up 3 things:
 
 1. Signaling server
 2. TURN server
-3. The PhoneRTC Cordova plugin
+3. PhoneRTC Cordova plugin
 
 ### Setting up a Signaling server
 
