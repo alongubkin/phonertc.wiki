@@ -22,3 +22,11 @@ Attach an event handler function for one or more events to the session. The avai
  * `answer` - when the connection has successfully established
  * `disconnect` - when one side ends the session
 
+<a name="call" href="#call">#</a> **Session.off**(<i>eventName, fn</i>)
+
+Remove an event handler.
+
+<a name="receiveMessage" href="#receiveMessage">#</a> **Session.receiveMessage**(data)
+
+Handle a message that was sent by the session peer. `data` must be an object.
+
