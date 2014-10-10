@@ -6,7 +6,7 @@ Other solutions, such as OpenTok and Weemo, require you to use their own third-p
 
 PhoneRTC allows you to use your own servers, without relying on any third-parties.
 
-### Where are the native libraries in the libs directory taken from?
+### Where are the compiled libraries in the libs directory taken from?
 
 The `libs` directory contains compiled libraries from the [official WebRTC project](https://code.google.com/p/webrtc/). If you want to build them yourself, use the following tutorials:
 
