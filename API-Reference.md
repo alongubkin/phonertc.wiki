@@ -8,8 +8,17 @@ A session represents a connection between 2 users.
 
 <a name="session_constructor" href="#session_constructor">#</a> **Session**(<i>config</i>)
 
-Constructs a new Session based on the `config` parameter. The `config` parameter should be an object with the following properties:
+Construct a new Session based on the `config` parameter. The `config` parameter should be an object with the following properties:
 
  * `isInitiator` (boolean) - determines whether or not this session sends the WebRTC offer.
  * `turn` (object) - represents the details of the TURN server. Has 3 string properties: `host`, `username` and `password`.
  * `streams` (object) - represents which tracks will be sent. Has 2 boolean properties: `audio`, `video`.
+
+<a name="call" href="#call">#</a> **Session.on**(<i>eventName, fn</i>)
+
+Attach an event handler function for one or more events to the session. The available events are:
+
+ * `sendMessage` - when PhoneRTC wants to send a message to the peer
+ * `answer` - when the connection has successfully established
+ * `disconnect` - when one side ends the session
+
