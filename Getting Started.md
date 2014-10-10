@@ -71,4 +71,4 @@ After we've created a new session, configured it, and handled its events - we ca
 
     session.call();
 
-**Note:** The callee (the client with `isInitiator = false`) must use the `call` function _before_ the caller (the client with `isInitiator = true`).
+**Note:** The callee (`isInitiator = false`) must use the `call` function _before_ the caller (`isInitiator = true`).
