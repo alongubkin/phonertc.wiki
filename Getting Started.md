@@ -120,3 +120,5 @@ So there isn't really anything new here. When the group admin (or whatever) adds
  3. Create a new session between himself and the new user
 
 The new user who receives the existing users list needs to start a session with each one of them, and each of the existing users needs to start a session with the new user. That's it!
+
+One thing to note is that the video view would be automatically divided between all the users. 
