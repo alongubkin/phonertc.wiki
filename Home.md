@@ -21,3 +21,5 @@ It supports Android, iOS and Browser platforms.
 * New website
 * Renegotiation
 * Documentation
+* Improved Android video performance
+* Lots of bugfixes
