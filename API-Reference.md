@@ -26,7 +26,7 @@ Attach an event handler function for one or more events to the session. The avai
 
 Remove an event handler.
 
-<a name="receiveMessage" href="#receiveMessage">#</a> **Session.receiveMessage**(data)
+<a name="receiveMessage" href="#receiveMessage">#</a> Session.**receiveMessage**(data)
 
 Handle a message that was sent by the session peer. `data` must be an object.
 
