@@ -101,6 +101,22 @@ Now we need to let PhoneRTC know of our new video container. **Before starting a
 
 The `local` property lets you configure the local video size and position. You can omit it if you don't want local video view, it's optional.
 
-Note that the `setVideoView` is global and not related to any `Session`.
+Note that the `setVideoView` is global and not related to any `Session`. This fact will be useful later on for group calls.
 
 Make sure to change `streams.video` in the Session config to `true`, and you should have a working video chat!
+
+## Group Calls
+
+In PhoneRTC, group calls work by creating multiple sessions. Let's assume we have a group call between 3 users: A, B, C. 
+
+ * User A has a session to B and a session to C
+ * User B has a session to A and a session to C
+ * User C has a session to A and a session to B
+
+So there isn't really anything new here. When the group admin (or whatever) adds a new user to the group call, he needs to do 3 things:
+
+ * Send a message to the new user with a list of the existing users (including himself)
+ * Send a message to the existing users with the details of the new user
+ * Create a new session between himself and the new user
+
+The new user who receives the existing users list needs to start a session with each one of them, and each of the existing users needs to start a session with the new user. That's it!
