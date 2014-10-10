@@ -72,3 +72,35 @@ After we've created a new session, configured it, and handled its events - we ca
     session.call();
 
 **Note:** The callee (`isInitiator = false`) must use the `call` function _before_ the caller (`isInitiator = true`).
+
+Right now, you should have a working voice chat.
+
+## Adding Video
+
+To add a video, we need to first make a container for it. A simple `<div>` should be enough:
+
+    <div id="videoContainer"></div>
+
+Make sure to make it square with fixed width and height:
+
+    #videoContainer {
+        width: 300px;
+        height: 300px;
+        background-color: #000;
+    }
+
+Now we need to let PhoneRTC know of our new video container. **Before starting any call**, use the `phonertc.setVideoView` method:
+
+    phonertc.setVideoView({
+        container: document.getElementById('videoContainer'),
+        local: {
+            position: [0, 0],
+            size: [100, 100]
+        }
+    });
+
+The `local` property lets you configure the local video size and position. You can omit it if you don't want local video view, it's optional.
+
+Note that the `setVideoView` is global and not related to any `Session`.
+
+Make sure to change `streams.video` in the Session config to `true`, and you should have a working video chat!
