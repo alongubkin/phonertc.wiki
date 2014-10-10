@@ -65,7 +65,7 @@ We'll also handle the `answer` and `disconnect` events:
         console.log('Other client disconnected!');
     });
 
-## Calling
+## Initializing the call
 
 After we've created a new session, configured it, and handled its events - we can now actually start the call. 
 
