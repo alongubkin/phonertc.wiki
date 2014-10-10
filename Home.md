@@ -14,6 +14,8 @@ It supports Android, iOS and Browser platforms.
 
 ## What's new in PhoneRTC 2.0?
 
+PhoneRTC 2.0 is a major step:
+
 * The iOS plugin has been rewritten in Swift
 * Multi-session support
 * Browser support
