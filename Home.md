@@ -1,4 +1,4 @@
-PhoneRTC is a Cordova plugin that makes it easy to add WebRTC-based video and voice chat to your Cordova app without any third party servers. It supports iOS, Android and the Browser platforms. 
+**PhoneRTC** is a Cordova plugin that makes it easy to add WebRTC-based video and voice chat to your Cordova app without any third party servers. It supports iOS, Android and the Browser platforms. 
 
 ## Resources
 
