@@ -25,8 +25,10 @@ To start a new session, you'll first need to create a new `Session` object in _b
 
     var session = new phonertc.Session(config);
 
-A brief summary of the config properties:
+**A brief summary of the config properties:**
 
  * The `isInitiator` property determines whether or not the current client is the caller or the callee. Basically, if you have two users, one should have `isInitiator = true` and the other should have `isInitiator = false`.
 
  * The `turn` property represents the details for your TURN server.
+
+ * The `streams.audio` property determines whether or not the current user sends his local audio track (microphone output) to the other user. Same for `streams.video`.
