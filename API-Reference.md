@@ -32,6 +32,6 @@ Handle a message that was sent by the session peer. `data` must be an object.
 
 <a name="call" href="#call">#</a> **Session.call**(data)
 
-Start a call between the two users. 
+Start a call.
 
 Note that this should be called on the client with `config.isInitiator = false` _before_ the client with `config.isInitiator = true`.
