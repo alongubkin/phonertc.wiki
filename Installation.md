@@ -66,6 +66,7 @@ Create a new Cordova project:
 
     cordova create <name>
     cordova platform add ios android
+    cordova platform add browser --usegit
 
 Add the plugin:
 
