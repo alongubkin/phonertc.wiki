@@ -2,6 +2,8 @@
 
 It supports Android, iOS and Browser platforms. 
 
+**NOTE:** All content in this wiki refers to the 2.0-beta version, which is in the [groupchat](https://github.com/alongubkin/phonertc/tree/groupchat) branch. 
+
 ## Resources
 
 * [Introduction](http://phonertc.io/)
