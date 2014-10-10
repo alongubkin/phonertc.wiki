@@ -34,3 +34,33 @@ To start a new session, you'll first need to create a new `Session` object in _b
  * The `turn` property represents the details for your TURN server.
 
  * The `streams.audio` property determines whether or not the current user sends his local audio track (microphone output) to the other user. Same for `streams.video`.
+
+## Session Event Handling
+
+The next step is to handle the Session's events. The first, and the most important event we'll handle is the `sendMessage` event:
+
+    session.on('sendMessage', function (data) { 
+        signaling.send(otherUser, data);
+    });
+
+The `sendMessage` event is called by PhoneRTC when it wants to send a message to the other client. You don't care about the content of these messages, you just need to provide a way to transmit them. 
+
+Note that `data` is a JSON object. You can use `JSON.stringify` to turn it into a string.
+
+When you receive a new message from the other client, use the `session.receiveMessage` method to notify PhoneRTC. For example:
+
+    signaling.onMessage = function (message) {
+        session.receiveMessage(message);
+    };
+
+Note that `receiveMessage` accepts a JSON object, not a string. You can use `JSON.parse` to turn the string into an object.
+
+We'll also handle the `answer` and `disconnect` events:
+
+    session.on('answer', function () { 
+        console.log('Other client answered!');
+    });
+
+    session.on('disconnect', function () { 
+        console.log('Other client disconnected!');
+    });
