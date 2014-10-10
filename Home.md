@@ -16,11 +16,11 @@ It supports Android, iOS and Browser platforms.
 
 PhoneRTC 2.0 is a major step:
 
+* [New website](http://phonertc.io)
 * The iOS plugin has been rewritten in Swift
 * Multi-session support
 * Browser support
 * Demo app based on Ionic Framework
-* New website
 * Renegotiation
 * Documentation
 * Improved Android video performance
