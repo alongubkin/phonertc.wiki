@@ -20,7 +20,7 @@ PhoneRTC 2.0 is a major step forward:
 * The iOS plugin has been rewritten in Swift
 * Multi-session support
 * Browser support
-* Demo app based on Ionic Framework
+* Demo app based on [Ionic](http://ionicframework.com)
 * Renegotiation
 * Documentation
 * Improved Android video performance
