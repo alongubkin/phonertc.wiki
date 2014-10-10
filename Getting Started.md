@@ -8,7 +8,7 @@ If you don't, please follow the instructions in the [Installation](/alongubkin/p
 
 PhoneRTC's most basic concept is the **Session** - a connection between exactly 2 users. All voice calls, video calls and even group calls work with Sessions. 
 
-Here's an example for initializing a new session:
+To start a new session, you'll first need to create a new `Session` object in _both users_. Here's an example for creating a `Session` object:
 
     var config = {
         isInitiator: true,
@@ -24,3 +24,9 @@ Here's an example for initializing a new session:
     }
 
     var session = new phonertc.Session(config);
+
+A brief summary of the config properties:
+
+ * The `isInitiator` property determines whether or not the current client is the caller or the callee. Basically, if you have two users, one should have `isInitiator = true` and the other should have `isInitiator = false`.
+
+ * The `turn` property represents the details for your TURN server.
