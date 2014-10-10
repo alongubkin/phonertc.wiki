@@ -14,7 +14,7 @@ Construct a new Session based on the `config` parameter. The `config` parameter 
  * `turn` (object) - represents the details of the TURN server. Has 3 string properties: `host`, `username` and `password`.
  * `streams` (object) - represents which tracks will be sent. Has 2 boolean properties: `audio`, `video`.
 
-<a name="call" href="#call">#</a> **Session.on**(<i>eventName, fn</i>)
+<a name="on" href="#on">#</a> **Session.on**(<i>eventName, fn</i>)
 
 Attach an event handler function for one or more events to the session. The available events are:
 
@@ -22,7 +22,7 @@ Attach an event handler function for one or more events to the session. The avai
  * `answer` - when the connection has successfully established
  * `disconnect` - when one side ends the session
 
-<a name="call" href="#call">#</a> **Session.off**(<i>eventName, fn</i>)
+<a name="off" href="#off">#</a> **Session.off**(<i>eventName, fn</i>)
 
 Remove an event handler.
 
@@ -30,3 +30,8 @@ Remove an event handler.
 
 Handle a message that was sent by the session peer. `data` must be an object.
 
+<a name="call" href="#call">#</a> **Session.call**(data)
+
+Start a call between the two users. 
+
+Note that this should be called on the client with `config.isInitiator = false` _before_ the client with `config.isInitiator = true`.
