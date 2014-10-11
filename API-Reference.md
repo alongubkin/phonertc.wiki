@@ -55,7 +55,8 @@ Note that this should be called on the client with `config.isInitiator = false` 
 
 <a name="renegotiate" href="#renegotiate">#</a> Session.**renegotiate**()
 
-Remove and add the Media Stream. This method is useful when updating the Session config. To implement Mute, for example:
+Remove and add the Media Stream. This method is useful when updating the Session config. For example:
 
+    // Mute
     session.config.audio = false;
     session.renegotiate();
