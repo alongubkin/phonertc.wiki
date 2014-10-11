@@ -52,3 +52,10 @@ Handle a message that was sent by the session peer. `data` must be an object.
 Initialize a call by starting the PhoneRTC handshaking process.
 
 Note that this should be called on the client with `config.isInitiator = false` _before_ the client with `config.isInitiator = true`.
+
+<a name="renegotiate" href="#renegotiate">#</a> Session.**renegotiate**()
+
+Remove and add the Media Stream. This method is useful when updating the Session config. To implement Mute, for example:
+
+    session.config.audio = false;
+    session.renegotiate();
