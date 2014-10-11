@@ -17,7 +17,7 @@ Hide the video view.
 
 <a name="showVideoView" href="#showVideoView">#</a> **showVideoView**()
 
-Show the video view. The video view is visible by default, you only need to call this method if you want to show the video after calling [hideVideoView](#hideVideoView).
+Show the video view. Note that the video view is visible by default, you only need to call this method if you want to show the video after hiding it with [hideVideoView](#hideVideoView).
 
 ## Session
 
