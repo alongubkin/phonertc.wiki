@@ -11,6 +11,14 @@ Create or update the video view based on the `config` parameters. The `config` p
  * `container` (DOMElement) - The DOM element of the container. Should be a square with fixed width and height.
  * `local` (object) - Represents the details of the local video view. Has 2 array properties: `position` and `size`. Each array has 2 number items that represents left or width and top or height respectively. Optional. 
 
+<a name="hideVideoView" href="#hideVideoView">#</a> **hideVideoView**()
+
+Hide the video view.
+
+<a name="showVideoView" href="#showVideoView">#</a> **showVideoView**()
+
+Show the video view. The video view is visible by default, you only need to call this method after calling **setVideoView**.
+
 ## Session
 
 A session represents a connection between 2 users.
