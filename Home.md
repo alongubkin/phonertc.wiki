@@ -1,3 +1,5 @@
+<img src="http://phonertc.io/images/logo_black.png" width="300">
+
 **PhoneRTC** is a [Cordova](http://cordova.apache.org/) plugin that makes it easy to add WebRTC-based video and voice chat to your app without any third party servers. 
 
 It supports Android, iOS and Browser platforms. 
