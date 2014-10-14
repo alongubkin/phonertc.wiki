@@ -10,6 +10,13 @@ It supports Android, iOS and Browser platforms.
 * [API Reference](/alongubkin/phonertc/wiki/API-Reference)
 * [Frequently Asked Questions](/alongubkin/phonertc/wiki/F.A.Q)
 
+## Additional Plugins
+
+Useful Cordova plugins to use with PhoneRTC:
+
+* [AudioToggle](https://github.com/alongubkin/audiotoggle) - For switching between speaker and earpiece 
+* [org.chromium.power](https://github.com/MobileChromeApps/mobile-chrome-apps/tree/master/chrome-cordova/plugins/chrome.power) - For keeping the display awake in video calls
+
 ## What's new in PhoneRTC 2.0?
 
 PhoneRTC 2.0 is a major step forward:
