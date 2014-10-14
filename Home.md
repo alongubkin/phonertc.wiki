@@ -14,7 +14,7 @@ It supports Android, iOS and Browser platforms.
 
 Useful Cordova plugins to use with PhoneRTC:
 
-* [AudioToggle](https://github.com/alongubkin/audiotoggle) - For switching between speaker and earpiece 
+* [com.dooble.audiotoggle](https://github.com/alongubkin/audiotoggle) - For switching between speaker and earpiece 
 * [org.chromium.power](https://github.com/MobileChromeApps/mobile-chrome-apps/tree/master/chrome-cordova/plugins/chrome.power) - For keeping the display awake in video calls
 
 ## What's new in PhoneRTC 2.0?
