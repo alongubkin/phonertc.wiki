@@ -60,3 +60,9 @@ Remove and add the Media Stream. This method is useful when updating the session
     // Mute
     session.streams.audio = false;
     session.renegotiate();
+
+Note: This method is not supported in the browser platform.
+
+<a name="close" href="#close">#</a> Session.**close**()
+
+Close the session. The `disconnect` event will be called.
