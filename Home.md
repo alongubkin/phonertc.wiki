@@ -9,6 +9,7 @@ It supports Android, iOS and Browser platforms.
 * [Getting Started](/alongubkin/phonertc/wiki/Getting-Started)
 * [API Reference](/alongubkin/phonertc/wiki/API-Reference)
 * [Frequently Asked Questions](/alongubkin/phonertc/wiki/F.A.Q)
+* [StackOverflow](http://stackoverflow.com/questions/tagged/phonertc)
 
 ## Additional Plugins
 
