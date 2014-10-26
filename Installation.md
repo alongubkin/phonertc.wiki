@@ -47,7 +47,7 @@ The signaling server is simply a **way to exchange messages between 2 users**. I
 
 We recommend using [socket.io](http://socket.io/) or [SignalR](http://signalr.net/) for this purpose. 
 
-A SocketIO-based signaling server is provided in the [demo/server](https://github.com/alongubkin/phonertc/tree/groupchat/demo/server) directory as an example.
+A SocketIO-based signaling server is provided in the [demo/server](https://github.com/alongubkin/phonertc/tree/master/demo/server) directory as an example.
 
 ### Setting up a TURN server
 
