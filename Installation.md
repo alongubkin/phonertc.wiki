@@ -37,6 +37,8 @@ For iOS, follow these steps:
 
 `Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
 
+`Runpath Search Paths => $(inherited) @executable_path/Frameworks`
+
 Repeat step 4 for the CordovaLib project
 
 ### Setting up a Signaling server
