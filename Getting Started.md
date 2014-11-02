@@ -17,7 +17,7 @@ To start a new session, you'll first need to create a new `Session` object in _b
         turn: {
             host: 'turn:turn.example.com:3478',
             username: 'test',
-            password: '123'`
+            password: '123'
         },
         streams: {
             audio: true,
