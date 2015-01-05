@@ -31,15 +31,19 @@ For iOS, follow these steps:
 3. In General, change Deployment Target to 7.0 or above
 4. Go to Build Settings and change:
  
-`Valid Architectures => armv7`
+a. `Valid Architectures => armv7`
 
-`Build Active Architecture Only => No`
+b. `Build Active Architecture Only => No`
 
-`Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
+c. `Runpath Search Paths => $(inherited) @executable_path/Frameworks`
 
-`Runpath Search Paths => $(inherited) @executable_path/Frameworks`
+d. `Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
 
-Repeat step 4 for the CordovaLib project
+e. `Embedded content contains Swift Code => yes`
+
+5. Repeat steps 4a. - 4c. for the CordovaLib project
+
+6. Make sure your build target is an actual iPhone or iPad running on the arm7 architecture. The iPhone and iPad simulators are not emulators, and only run on i386. The compiled RTC libraries for ios have been built for arm7.
 
 ### Setting up a Signaling server
 
