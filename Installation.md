@@ -31,15 +31,15 @@ For iOS, follow these steps:
 3. In General, change Deployment Target to 7.0 or above
 4. Go to Build Settings and change:
  
-a. `Valid Architectures => armv7`
+    a. `Valid Architectures => armv7`
 
-b. `Build Active Architecture Only => No`
+    b. `Build Active Architecture Only => No`
 
-c. `Runpath Search Paths => $(inherited) @executable_path/Frameworks`
+    c. `Runpath Search Paths => $(inherited) @executable_path/Frameworks`
 
-d. `Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
+    d. `Objective-C Bridging Header => [ProjectName]/Plugins/com.dooble.phonertc/Bridging-Header.h`
 
-e. `Embedded content contains Swift Code => yes`
+    e. `Embedded content contains Swift Code => yes`
 
 5. Repeat steps 4a. - 4c. for the CordovaLib project
 
