@@ -10,7 +10,6 @@ Create or update the video view based on the `config` parameters. The `config` p
 
  * `container` (DOMElement) - The DOM element of the container. Should be a square with fixed width and height.
  * `local` (object) - Represents the details of the local video view. Has 2 array properties: `position` and `size`. Each array has 2 number items that represents left or width and top or height respectively. Optional. 
- * `camera` (String) - Determines which camera to use. Has 2 optional value, `Front` for front camera and `Back` for back camera. Optional. 
 
 <a name="hideVideoView" href="#hideVideoView">#</a> **hideVideoView**()
 
