@@ -25,7 +25,7 @@ To start a new session, you'll first need to create a new `Session` object in _b
         }
     }
 
-    var session = new phonertc.Session(config);
+    var session = new cordova.plugins.phonertc.Session(config);
 
 **A brief summary of the config properties:**
 
