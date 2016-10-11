@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **API Reference      qqq===============**
+> [Wiki](Home) ▸ **API Reference**
 
 ### Everything in PhoneRTC is scoped under the `phonertc` namespace.
 
